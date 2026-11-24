@@ -160,3 +160,16 @@ ul{list-style:none;margin:0;padding:0}
 [dir="rtl"] .hero-deck::before{left:38%}
 @media (max-width:860px){[dir="rtl"] .hero-deck::before{left:50%}}
 :lang(ar) h1,:lang(ur) h1,:lang(ar) h2,:lang(ur) h2,:lang(hi) h1,:lang(pa) h1,:lang(gu) h1,:lang(bn) h1{line-height:1.3;letter-spacing:0}
+
+/* phrase list: text links to its page, speaker plays the English */
+.phrases .ph{display:flex;align-items:center;gap:8px;padding:10px 10px 10px 16px;border-radius:18px;background:var(--paper);box-shadow:0 0 0 1px var(--edge)}
+.ph-link{flex:1;min-width:0;display:grid;color:var(--ink);text-decoration:none}
+a.ph-link:hover .say-en{text-decoration:underline}
+.say-btn{all:unset;cursor:pointer;display:grid;place-items:center;flex:none}
+.say-btn .say-ico{grid-row:auto;grid-column:auto}
+.say-btn.playing .say-ico{background:var(--coral)}.say-btn.playing .say-ico::after{background:#fff}
+.say-btn:focus-visible{outline:3px solid var(--navy2);outline-offset:2px;border-radius:50%}
+.phrase h1{margin-top:4px}
+.ph-en{display:flex;align-items:center;gap:10px;font-size:clamp(1.6rem,4vw,2.4rem);font-weight:800;color:var(--navy2);margin:10px 0 18px}
+.phrase .meaning{margin-bottom:22px}
+.no-speech .say-btn{display:none}

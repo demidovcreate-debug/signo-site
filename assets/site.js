@@ -16,7 +16,7 @@
     var u = new SpeechSynthesisUtterance(b.getAttribute('data-say'));
     u.lang = 'en-GB'; u.rate = 0.9;
     if (voice) u.voice = voice;
-    document.querySelectorAll('.say.playing').forEach(function (x) { x.classList.remove('playing'); });
+    document.querySelectorAll('.playing').forEach(function (x) { x.classList.remove('playing'); });
     b.classList.add('playing');
     u.onend = u.onerror = function () { b.classList.remove('playing'); };
     synth.speak(u);
