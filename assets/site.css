@@ -54,6 +54,9 @@ ul{list-style:none;margin:0;padding:0}
 .btn:hover{transform:translateY(-2px);box-shadow:0 18px 36px -14px var(--coral)}
 .btn-sm{min-height:40px;padding:0 16px;font-size:.88rem;box-shadow:none}
 .btn-light{background:#fff;color:var(--navy);box-shadow:0 14px 30px -14px rgba(0,0,0,.4)}
+.btn-ghost{background:var(--paper);color:var(--navy2);border:1px solid var(--edge);box-shadow:none}
+.more{margin-top:22px;text-align:center}
+.group-h{margin:44px 0 16px}
 .btn-mark{width:18px;height:18px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 3v12m0 0-5-5m5 5 5-5M5 20h14' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 3v12m0 0-5-5m5 5 5-5M5 20h14' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
 @media (max-width:560px){.btn-sm{display:none}}
 
@@ -173,3 +176,4 @@ a.ph-link:hover .say-en{text-decoration:underline}
 .ph-en{display:flex;align-items:center;gap:10px;font-size:clamp(1.6rem,4vw,2.4rem);font-weight:800;color:var(--navy2);margin:10px 0 18px}
 .phrase .meaning{margin-bottom:22px}
 .no-speech .say-btn{display:none}
+.tile-name{overflow-wrap:break-word;hyphens:auto}
